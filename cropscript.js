@@ -2,7 +2,6 @@ let port;
 let writer;
 let rainChance = 50;
 
-// 🔌 CONNECT TO ARDUINO
 document.getElementById("connect").addEventListener("click", async () => {
     try {
         port = await navigator.serial.requestPort();
@@ -16,7 +15,7 @@ document.getElementById("connect").addEventListener("click", async () => {
     }
 });
 
-// 🌧️ FETCH WEATHER
+
 async function getWeather() {
     try {
         const apiKey = "7dd4d6e7ce3adb6c4c77cef20a133a77"; 
