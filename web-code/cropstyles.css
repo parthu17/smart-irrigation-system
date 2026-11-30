@@ -20,15 +20,6 @@ h1{
     padding:0 10px;
     min-height:400px;
     min-width:400px;
-    
-
-}
-.container img{
-    width:55%;
-    margin:10px;
-    aspect-ratio:2/1;
-
-
 }
 h2{
     text-align:center;
@@ -81,5 +72,9 @@ button:hover{
     }
     .container{
         min-height: 450px;
+        min-width:350px;
+    }
+    body{
+        margin:auto;
     }
 }
