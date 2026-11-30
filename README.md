@@ -11,6 +11,7 @@ To reduce unnecessary water usage in irrigation by automating pump control based
 - **Soil Moisture Monitoring:** Reads soil moisture values using a soil moisture sensor.
 - **Weather Integration:** Retrieves rain forecast probability using the OpenWeatherMap API.
 - **Web Interface:** Allows users to select soil settings and send inputs to the Arduino.
+- **Tested on Mobile:** Website is compatible to be accessed from both desktop and mobile.
 - **Automated Irrigation Logic:** Evaluates soil moisture and rain probability against predefined thresholds.
 - **Relay-Based Pump Control:** Switches the water pump ON or OFF according to the decision logic.
 - **Hardware Demonstration:** Includes project photos and videos documenting the prototype and testing.
@@ -104,8 +105,6 @@ using a drive link.
 
 The website uses the OpenWeatherMap API to retrieve forecast data. Configure a valid API key before running the website.
 
-**Security:** Do not publish personal API keys in a public repository. If a key has already been committed, rotate it with the provider and remove it from the source code and Git history as appropriate.
-
 ## Testing and Calibration(Modify the moisture threshold of the analog sensor by recalibration)
 
 - Measure sensor readings in dry and moist soil.
@@ -136,4 +135,3 @@ The website uses the OpenWeatherMap API to retrieve forecast data. Configure a v
 ## Project Context
 
 Developed as an academic project on **Rural Development Schemes**, exploring how basic automation, soil sensing, and weather information can help support more efficient water usage in irrigation.
-

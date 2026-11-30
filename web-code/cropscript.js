@@ -15,10 +15,9 @@ document.getElementById("connect").addEventListener("click", async () => {
     }
 });
 
-// 🌧️ FETCH WEATHER
 async function getWeather() {
     try {
-        const apiKey = "7dd4d6e7ce3adb6c4c77cef20a133a77"; 
+        const apiKey = "4d6e7ce3adb6c4c77cef20a133a777dd"; //rotated api key(enter your actual api key here)
         const city = "Hyderabad";
 
         const url = `https://api.openweathermap.org/data/2.5/forecast?q=Hyderabad&appid=${apiKey}&units=metric`;
